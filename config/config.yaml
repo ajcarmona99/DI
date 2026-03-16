@@ -1,0 +1,7 @@
+app:
+  name: Productivity App
+  version: 1.0
+
+files:
+  tasks: task.json
+  notes: note.txt
